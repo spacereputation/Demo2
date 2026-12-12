@@ -7,7 +7,7 @@ Web development is the process of creating websites and web applications. HTML p
 
 Learning HTML is a useful first step because it teaches you how browsers organize headings, paragraphs, images, links, lists, and other types of content.
 
-![Laptop displaying programming code on a desk](https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80)
+![Laptop displaying programming code on a desk](https://www.kantipurinternational.edu.np/brand/kic-logo-light.png)
 
 ### HTML Elements Demonstrated
 This beginner-friendly webpage includes the following elements:
